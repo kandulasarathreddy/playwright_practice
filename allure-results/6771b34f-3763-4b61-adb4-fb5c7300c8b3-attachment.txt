@@ -1,0 +1,2 @@
+application is opened
+login is successfull
